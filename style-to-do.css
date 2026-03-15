@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tauri&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
+body{
+    background-image: url(image/fond.jpg);
+    background-size: cover;
+}
+h1{
+    font-size: 25px;
+    color: white;
+    text-shadow: 0 0 5px black;
+
+}
+.conteneur{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Tauri", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    zoom: 190%;
+}
+.conteneurb{
+    padding:10px;
+    border-radius: 10px;
+    background-color: #607d8b85;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.here{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    list-style: none;
+    text-shadow: 0 0 5px black;
+    background-color: #00000022;
+    width: 250px;
+    color: white;
+    margin: 10px 0 ;
+    font-size: 12px;
+    max-width: 250px;
+}
+#ajoute ,#retirer,#td-text, .here ,#cocher,#décocher,#normal{
+    border-radius: 5px;
+    font-family: "Tauri", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.affich{
+    display: flex;
+    color: white;
+    text-shadow: 0 0 5px rgb(46, 33, 183);
+    background-color: rgba(0, 0, 0, 0.139);
+    border-radius: 5px;
+    margin: 0px;
+    font-size: 13px;
+    padding: 5px 0;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.contour{
+    border-radius: 5px;
+    background-color: #ffffff00;
+    padding: 5px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+#normal,#décocher,#cocher{
+    background-color: #ffffff72;
+    padding:2px;
+}
+
+#décocher:hover{
+    border: 1px white solid;
+    transition: 0.5s;
+}
+#normal:hover{
+    border: 1px white solid;
+    transition: 0.5s;}
+#cocher:hover{
+    border: 1px white solid;
+    transition: 0.5s;
+}
+#normal{
+    border: 2px white solid;
+}
+.icon{width: 10px;}
+
+.NewLi{
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
